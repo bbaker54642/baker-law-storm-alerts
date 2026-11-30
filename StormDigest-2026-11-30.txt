@@ -1,4 +1,60 @@
 BAKER LAW STORM DIGEST
 Date: 2026-11-30
-Status: RUN STARTED 2026-11-30T13:08:26Z
-If this file still says RUN STARTED, the run did not finish.
+Status: COMPLETE
+Window: 2026-11-26 to 2026-11-30
+Source access: 11 hosts opened, 0 blocked (no host that mattered was blocked; Lubbock and coastal news sites were searched but no page from them was opened because the searches returned nothing dated in the window)
+New storms this run: 1 | Storms with observed damage: 1 | Post-worthy: 0 | Drafts: 0
+
+--- AT A GLANCE ---
+Nothing qualified this period. The one event was a strong cold front with non-thunderstorm high winds across the Texas Panhandle and South Plains on the evening of Saturday, Nov. 28 into early Nov. 29, with a peak measured gust of 81 mph near Stratford.
+Observed damage was limited to downed trees, a highway sign, a transformer and power lines, and power outages in Lubbock and Amarillo. No report or article showed a damaged home or business, so it is not post-worthy and no draft was written.
+No storm reports of any kind came from the coastal offices (Corpus Christi, Houston/Galveston, Brownsville, Lake Charles) in the window, and SPC lists no Texas tornado, hail or thunderstorm wind reports for Nov. 25 to 30.
+Look first at the deadlines list: the Horizon City SBA center closes Dec. 8 and the Dec. 29 FEMA and SBA dates for the summer storms disaster (includes Bexar County) are four weeks out. All were re-read from the official pages today. If the firm wants a deadline reminder post, now is the time to ask for one.
+Not confirmed: whether any structures were damaged in the Panhandle wind event. Four web searches found one relevant article (Amarillo outages, opened); nothing was found for Lubbock, Dalhart or the coast.
+
+--- STORMS ---
+Event: Non-thunderstorm high winds behind a cold front, Texas Panhandle and South Plains
+Storm date: 2026-11-28 (follow-up posts are scheduled from this date)
+Counties: gusts of 58 mph or more were reported in Dallam, Sherman, Hartley, Moore, Hansford, Hutchinson, Oldham, Potter, Randall, Carson, Deaf Smith, Gray, Hemphill, Lipscomb, Ochiltree, Roberts, Wheeler, Armstrong, Donley, Collingsworth, Castro, Swisher, Briscoe, Hall, Childress, Hale, Floyd, Motley, Cottle, Lamb, Hockley, Lubbock, Crosby, Dickens, Garza, King, Foard, Hardeman, Wilbarger, Knox and Wichita counties. Damage reports came only from Hartley, Dallam and Lubbock counties.
+What happened:
+Highest gusts listed by NWS Amarillo: 81 mph 4 W Stratford at 6:36 PM Nov. 28, 80 mph 9 NE Dalhart at 6:41 PM, 76 mph 9 SW Spearman at 8:37 PM, 74 mph 3 SW Dalhart at 7:53 PM, 67 mph 6 E Amarillo at 8:05 PM. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSAMA&limit=4&fmt=text
+NWS Lubbock published its list as "highest observed wind gusts during the evening of 11/28 through early morning 11/29"; its storm reports include 72 mph 1 E Memphis (Hall County), 68 mph 6 S Anton (Hockley County), 67 mph 2 NW Reese Center and 62 mph at Lubbock International Airport. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202611250000&ets=202611302359 (statement text: https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSLUB&limit=4&fmt=text)
+Wind damage report, 1 NW Hartley (Hartley County): a picture sent by social media to NWS of a snapped tree limb roughly 7 inches in diameter. [OPENED] storm report feed above
+Wind damage report, Dalhart (Dallam County): a picture received by NWS of a large tree blown over and blocking a residential road. [OPENED] storm report feed above
+Wind damage report, 5 NE Wolfforth (Lubbock County): "Highway sign damaged along Loop 289 eastbound." [OPENED] storm report feed above
+Wind damage report, Lubbock: "About 2800 customers without power in Lubbock due to high winds." [OPENED] storm report feed above
+Wind damage report, 5 SW Lubbock: "Trees blown down by high winds." [OPENED] storm report feed above
+Wind damage report, 4 N Slide (Lubbock County): "Transformer and power line blown down by high winds. Road signs also reported blown down." [OPENED] storm report feed above
+Amarillo area: high winds affected power lines in Potter and Randall counties; Xcel's outage map showed over 1,000 outages as of 9:45 p.m. Saturday, 901 of them in northeast Amarillo (article published Nov. 28, 2026). [OPENED] https://abc7amarillo.com/news/local/power-outages-impacting-over-1000-xcel-customers-in-amarillo-area-and-across-tx-panhandle
+The same front reached North and Central Texas on Nov. 29 with lower gusts and no damage reports: 56 mph at Dallas Redbird Airport per NWS Fort Worth [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSFWD&limit=4&fmt=text ; 49 mph 3 N Alamo Heights (Bexar County) per NWS Austin/San Antonio [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSEWX&limit=4&fmt=text ; one storm report of 66 mph 3 N Round Rock (Williamson County) at 7 AM Nov. 29 from a single automated site, well above every other reading in that area [OPENED] storm report feed above
+No Texas entries in the SPC daily report files for Nov. 25, 26, 27, 28, 29 or 30 (these files cover tornado, hail and thunderstorm wind only). [OPENED] https://www.spc.noaa.gov/climo/reports/261128_rpts_filtered.csv (same address pattern for the other dates)
+Damage estimate: none reported
+Declarations: none. No new Texas declaration in FEMA data; the most recent are still FM-5677 (Hydra Fire, Sept. 15, 2026) and DR-4935 (Sept. 1, 2026) [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15 . No new state declaration; the newest entries on the TDEM list are still dated 11/13/26 [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Post-worthy: NO. Trees, signs and power equipment only; no damaged home or business in any report, no damage figure, no declaration, not a coastal county.
+
+--- DRAFT POSTS ---
+No drafts this period.
+
+--- CLAIMS AND INSURANCE NEWS ---
+Nothing new since the Nov. 25 digest.
+Checked and unchanged: TDI's latest news release is still Nov. 18, 2026 and its latest Commissioner's bulletin is still B-0009-26 [OPENED] https://www.tdi.texas.gov/news/index.html and https://www.tdi.texas.gov/bulletins/index.html . TWIA shows nothing newer than the Nov. 10 board meeting item and no interim meeting; next listed meeting Feb. 23, 2027 at the Moody Gardens Hotel in Galveston [OPENED] https://www.twia.org/
+State Farm Lloyds homeowners filing: no TDI action found. A search summary pointing to an Oct. 8 TDI page says TDI had not completed its review; that is old and was not opened today. [SNIPPET] https://tdi.texas.gov/news/2026/tdi10082026.html
+
+--- UPCOMING DEADLINES ---
+Dec. 8, 2026, 5 p.m.: SBA Disaster Loan Outreach Center in Horizon City "Closes permanently Tuesday, Dec. 8 at 5 p.m." [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+Dec. 29, 2026: last Individual Assistance filing date for FEMA DR-4935-TX (severe storms, straight-line winds, tornadoes and flooding, incident beginning July 12, 2026), as recorded in FEMA's declarations data (field lastIAFilingDate). Unchanged today. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935
+Dec. 29, 2026: SBA physical damage loan applications under FEMA-4935-DR ("Physical Loan Application Deadline Date: December 29, 2026."). [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Jan. 12, 2027: SBA physical damage loan applications, El Paso County storms of Oct. 23 to 26 ("The deadline to return physical damage applications is Jan. 12, 2027."). [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+July 30, 2027: SBA economic injury loan applications under FEMA-4935-DR. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Aug. 13, 2027: SBA economic injury loan applications, El Paso County storms ("The deadline to return economic injury applications is Aug. 13, 2027."). [OPENED] same SBA release as above
+
+--- NOT POST-WORTHY ---
+Panhandle and South Plains high winds, Nov. 28 to 29: trees, signs, power lines and outages only (see above).
+Horizon City (El Paso County) flood, Oct. 23 to 26: already drafted in the Nov. 18 digest. No FEMA major disaster declaration in FEMA data today and no damage figure found. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15
+Coast: no local storm report from the Corpus Christi, Houston/Galveston, Brownsville or Lake Charles offices from Nov. 25 through the morning of Nov. 30. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202611250000&ets=202611302359
+Tropical: "Tropical cyclone formation is not expected during the next 7 days." (NHC Atlantic outlook, 7 AM EST Nov. 30, 2026). [OPENED] https://www.nhc.noaa.gov/text/MIATWOAT.shtml
+NWS damage surveys: no survey statement from any Texas-area office in the window. The only new public information statements are the Nov. 29 wind gust lists from Amarillo, Lubbock, Fort Worth and Austin/San Antonio. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSAMA&limit=4&fmt=text (same address pattern checked for CRP, HGX, EWX, FWD, BRO, LUB, MAF, SJT, EPZ, SHV, LCH, OUN)
+Wildfire and other news: web searches returned no Texas wildfire or storm with damaged structures dated in the window; results were 2025 Houston tornado coverage and fires from earlier in 2026. No page from those results was opened. [SNIPPET] https://abc13.com/post/100-homes-damaged-tornadic-storm-ravages-northwest-harris-county-officials-say/18205593/ (a 2025 story, listed only to show what the search returned)
+Governor's office: no weather-related item on the news list newer than the Nov. 17 El Paso SBA announcement. [OPENED] https://gov.texas.gov/news
+
+--- END OF DIGEST ---
