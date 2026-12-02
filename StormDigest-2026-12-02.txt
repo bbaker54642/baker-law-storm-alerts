@@ -1,4 +1,56 @@
 BAKER LAW STORM DIGEST
 Date: 2026-12-02
-Status: RUN STARTED 2026-12-02T13:07:10Z
-If this file still says RUN STARTED, the run did not finish.
+Status: COMPLETE
+Window: 2026-11-29 to 2026-12-02
+Source access: 11 hosts opened, 1 blocked (tfsweb.tamu.edu, the Texas A&M Forest Service wildfire status page, returned 403; it mattered only for checking whether any wildfire burned structures)
+New storms this run: 0 | Storms with observed damage: 1 | Post-worthy: 0 | Drafts: 0
+
+--- AT A GLANCE ---
+Nothing qualified this period. No new storm damaged property in Texas between Nov. 29 and the morning of Dec. 2: the NWS storm report feed has no Texas report after 7:10 AM CST Nov. 29, and SPC lists no Texas tornado, hail or thunderstorm wind reports for Nov. 29 through Dec. 2.
+The one event with observed damage is the Nov. 28 to 29 Panhandle wind event already reported in the Nov. 30 digest. Two late reports were added to it by NWS Amarillo on Nov. 30: roof tiles blown off one home near Bushland (Randall County) and a tree uprooted in Wellington. One home does not meet any post criterion, so there is no draft.
+Look first at the deadlines list. The Horizon City SBA center closes Dec. 8, and the Dec. 29 FEMA and SBA dates for the summer storms disaster (includes Bexar County) are under four weeks out. All were re-read from the official pages today. If the firm wants a deadline reminder post, this is the week to ask for one.
+Also new: the Governor renewed the fire weather disaster proclamation on Dec. 1 for 51 East and Southeast Texas counties. That is a threat declaration, not damage. I could not confirm whether any wildfire actually burned structures in the window: the Forest Service page was blocked and three web searches returned only older fires.
+Not confirmed: news coverage of the window. Four web searches returned nothing dated Nov. 29 or later, and no news page was opened.
+
+--- STORMS ---
+Event: Non-thunderstorm high winds behind a cold front, Texas Panhandle and South Plains (carried over from the Nov. 30 digest; update only, not a new storm)
+Storm date: 2026-11-28 (follow-up posts are scheduled from this date)
+Counties: damage reports from Hartley, Dallam, Lubbock, Randall and Collingsworth counties. The Nov. 30 digest lists the wider set of counties with gusts of 58 mph or more.
+What happened:
+New since the last digest: wind damage report 8 SE Bushland (Randall County), 8:30 PM CST Nov. 28, source listed as public: "Roof tiles were blown off of a home on Otis Court." NWS Amarillo issued this report on Nov. 30. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202611290000&ets=202612022359
+New since the last digest: wind damage report, Wellington (Collingsworth County), 1:45 AM CST Nov. 29, source listed as public: "A large tree was uprooted along Corsicana Street." NWS Amarillo issued this report on Nov. 30. [OPENED] same storm report feed
+Unchanged from the last digest and re-read today in the same feed: peak measured gust 81 mph 4 W Stratford (Sherman County); a snapped tree limb near Hartley; a large tree blocking a residential road in Dalhart; a highway sign damaged on Loop 289 near Wolfforth; "About 2800 customers without power in Lubbock due to high winds"; trees down 5 SW Lubbock; a transformer, power line and road signs down 4 N Slide (Lubbock County). [OPENED] same storm report feed
+The latest Texas report in the feed is timed 7:10 AM CST Nov. 29 (wind gusts in the Hill Country, no damage noted). Nothing of any type is listed for Nov. 30, Dec. 1 or Dec. 2 as of about 13:10 UTC Dec. 2. [OPENED] same storm report feed
+No Texas entries in the SPC daily report files for Nov. 29, Nov. 30, Dec. 1 or Dec. 2. [OPENED] https://www.spc.noaa.gov/climo/reports/261201_rpts_filtered.csv (same address pattern for the other dates)
+No NWS damage survey or other public information statement newer than the Nov. 29 wind gust lists from any Texas-area office. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSAMA&limit=4&fmt=text (same address pattern checked for CRP, HGX, EWX, FWD, BRO, LUB, MAF, SJT, EPZ, SHV, LCH, OUN)
+Damage estimate: none reported
+Declarations: none for this event. No new Texas declaration in FEMA data; the most recent are still FM-5677 (Hydra Fire, Sept. 15, 2026) and DR-4935 (Sept. 1, 2026). [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15
+Post-worthy: NO. One home with roof tiles blown off, plus trees, signs and power equipment. No damage figure, no declaration covering it, not a coastal county, not widespread.
+
+--- DRAFT POSTS ---
+No drafts this period.
+
+--- CLAIMS AND INSURANCE NEWS ---
+TDI, Nov. 30, 2026 news release, "TDI helps Texans recover $123.4 million by resolving insurance issues": the Commissioner calls it "a record $123.4 million". The release says "Many Texans received money back when insurance companies took a second look at denied claims or adjusted claim settlement amounts," and that "TDI resolved over 25,000 complaints in fiscal year 2026. Texans most often asked for help with customer service issues, how their claims were handled, and settlement offers that didn't seem fair." This could support a non-storm post on the complaint process if Brandon wants one; none was drafted. [OPENED] https://www.tdi.texas.gov/news/2026/tdi11302026.html
+Governor's fire weather disaster proclamation renewed Dec. 1, 2026. It amends and renews the proclamation first issued Aug. 12, 2025 and declares a disaster in Anderson, Angelina, Bastrop, Bowie, Camp, Cass, Chambers, Cherokee, Delta, Fannin, Franklin, Freestone, Gregg, Grimes, Hardin, Harrison, Henderson, Hopkins, Houston, Hunt, Jasper, Jefferson, Lamar, Lee, Leon, Liberty, Madison, Marion, Montgomery, Morris, Nacogdoches, Newton, Orange, Panola, Polk, Rains, Red River, Rusk, Sabine, San Augustine, San Jacinto, Shelby, Smith, Titus, Trinity, Tyler, Upshur, Van Zandt, Walker, Washington and Wood counties. It certifies a threat ("increased fire weather conditions pose an imminent threat"), not damage. The document is a scanned image; the county list was read from the image, so check a county name against the original before quoting it. [OPENED] https://cdn.prod.website-files.com/5fcfde680bd548c23d797aef/6b0f789ed8be625ccb444ba2_DISASTER%20fire%20weather%20conditions%20IMAGE%2012-01-2026.pdf (listed as "12/1/26 Wildfire Disaster Declaration (16)" at https://www.tdem.texas.gov/disasters/active-disaster-declarations)
+Checked and unchanged: latest TDI Commissioner's bulletin is still B-0009-26 [OPENED] https://www.tdi.texas.gov/bulletins/index.html . No TDI release on the State Farm Lloyds homeowners filing [OPENED] https://www.tdi.texas.gov/news/index.html . TWIA shows nothing newer than the Nov. 10 board meeting item and no interim meeting; next listed meeting Feb. 23, 2027 at the Moody Gardens Hotel in Galveston [OPENED] https://www.twia.org/
+
+--- UPCOMING DEADLINES ---
+Dec. 8, 2026, 5 p.m.: SBA Disaster Loan Outreach Center in Horizon City (15371 Kentwood Ave.) "Closes permanently Tuesday, Dec. 8 at 5 p.m." [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+Dec. 29, 2026: last Individual Assistance filing date for FEMA DR-4935-TX (severe storms, straight-line winds, tornadoes and flooding, incident period July 12 to Aug. 4, 2026), as recorded in FEMA's declarations data (field lastIAFilingDate). Unchanged today. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935
+Dec. 29, 2026: SBA physical damage loan applications under FEMA-4935-DR ("Physical Loan Application Deadline Date: December 29, 2026."). [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Jan. 12, 2027: SBA physical damage loan applications, El Paso County storms of Oct. 23 to 26 ("The deadline to return physical damage applications is Jan. 12, 2027."). [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+July 30, 2027: SBA economic injury loan applications under FEMA-4935-DR ("Economic Injury (EIDL) Loan Application Deadline Date: July 30, 2027."). [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Aug. 13, 2027: SBA economic injury loan applications, El Paso County storms ("The deadline to return economic injury applications is Aug. 13, 2027."). [OPENED] same SBA release as above
+
+--- NOT POST-WORTHY ---
+Panhandle and South Plains high winds, Nov. 28 to 29: one home with roof tiles blown off, otherwise trees, signs, power lines and outages (see above).
+Fire weather proclamation, Dec. 1: a threat declaration for 51 counties with no observed damage in any source opened. Wildfire activity itself could not be checked: the Texas A&M Forest Service status page returned 403 (https://tfsweb.tamu.edu/?p=8493, not opened), and web searches returned only older fires such as the August 2026 Ross Fire. [SNIPPET] https://tfsweb.tamu.edu/?p=28093 (an older Ross Fire item, listed only to show what the search returned)
+Horizon City (El Paso County) flood, Oct. 23 to 26: already drafted in the Nov. 18 digest. No FEMA major disaster declaration in FEMA data today and no damage figure found. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15
+Coast: no local storm report from the Corpus Christi, Houston/Galveston, Brownsville or Lake Charles offices from Nov. 29 through the morning of Dec. 2. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202611290000&ets=202612022359
+Tropical: the season's last regular outlook (7 PM EST Nov. 30, 2026) says "Tropical cyclone formation is not expected during the next 7 days" and that routine outlooks resume May 15, 2027. [OPENED] https://www.nhc.noaa.gov/text/MIATWOAT.shtml
+Other state declarations on the TDEM list: the only other entry newer than Nov. 13 is an 11/27/26 diesel fuel shortage renewal, which is not weather. [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Governor's office news list: no storm or wildfire damage item; the weather-related entries seen are November renewals (drought, diesel fuel, border). [OPENED] https://gov.texas.gov/news
+News searches: four web searches (statewide storm damage, wildfire evacuations, East Texas wildfire, Amarillo and Bushland wind damage) returned nothing dated in the window; results were April 2026 North Texas tornadoes, a 2025 Houston tornado and the Ross Fire. No page from those results was opened. [SNIPPET] https://abc13.com/post/100-homes-damaged-tornadic-storm-ravages-northwest-harris-county-officials-say/18205593/ (a 2025 story, listed only to show what the search returned)
+
+--- END OF DIGEST ---
