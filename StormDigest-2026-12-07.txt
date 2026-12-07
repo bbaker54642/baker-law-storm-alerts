@@ -1,4 +1,107 @@
 BAKER LAW STORM DIGEST
 Date: 2026-12-07
-Status: RUN STARTED 2026-12-07T13:05:58Z
-If this file still says RUN STARTED, the run did not finish.
+Status: COMPLETE
+Window: 2026-12-03 to 2026-12-07
+Source access: 21 hosts opened, 7 blocked (the ones that mattered: texomashomepage.com and timesrecordnews.com, the two Wichita Falls outlets besides KAUZ, and ketk.com in East Texas; also apnews.com, kxan.com, kfdx.com, muensterenterprise.com). gov.texas.gov opened but its news list could not be read, so the Governor's news page was not checked this run.
+New storms this run: 6 | Storms with observed damage: 4 | Post-worthy: 1 | Drafts: 1
+
+--- AT A GLANCE ---
+A severe weather outbreak on Saturday, Dec. 5 produced tornadoes and large hail in North, West and East Texas. One event qualifies: a tornado near Burkburnett (Wichita County) left 10 homes with severe damage, per the Wichita County Sheriff's Office, and NWS Norman has given it a preliminary EF1 rating. One draft is written for it.
+Look first at that draft, and at the call I made on it: 10 homes is the low end of "many structures". If Brandon reads criterion (d) more strictly, this is a no-post period.
+The same day a tornado reported by the Nacogdoches County Sheriff's Office damaged homes east of Nacogdoches. Preliminary assessments put it at four homes with significant damage, which I treated as "a few" and did not draft. NWS Shreveport has not published a survey; it is on the watch list.
+Not confirmed: final NWS ratings and path details for either tornado, any dollar figure, and whether the 2.5 inch hail reported at Muenster damaged anything. Nothing was reported from the coast or San Antonio.
+Also new: TWIA's board holds an interim meeting Dec. 15 on catastrophe funding for 2027. The Horizon City SBA center closes tomorrow, Dec. 8, and the Dec. 29 FEMA and SBA dates are three weeks out.
+
+--- STORMS ---
+Event: Tornado, Burkburnett area
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Wichita (the tornado continued into Oklahoma)
+What happened:
+NWS storm report: tornado 2 W Burkburnett at 5:03 PM CST Dec. 5, source broadcast media livestream video. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612020000&ets=202612072359
+NWS Norman statement, 5:31 PM CST Dec. 6: lists "Burkburnett, TX to Devol, OK EF1" among at least 9 confirmed tornadoes in its area, 3 of them in Texas, and says one "began in Texas and moved across the Red River". It says the surveys "will take a few days to complete" and that path lengths, locations and final ratings are not done. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSOUN&limit=6&fmt=text
+KAUZ (published Dec. 6 evening CST): "The Wichita County Sheriff's office shared that 10 homes have severe damage as well as numerous power lines were down." Areas mainly affected were "FM 369, Thrift and Vaughn road, and Walker road." No injuries and all residents accounted for. [OPENED] https://www.newschannel6now.com/2026/12/07/tornado-causes-severe-home-damage-burkburnett/
+Same article: Oncor's area manager said "less than 100 customers are still without power" and that some damaged houses cannot take power yet. [OPENED] same KAUZ article
+WFAA (Dec. 5): "At least 10 homes have 'severe damage,' according to the Wichita County Sheriff's Office." The tornado touched down Saturday afternoon and moved into Oklahoma; the Burkburnett Fire Department reported damage assessments on structures along Vaughn Road and multiple downed electrical lines west of town. [OPENED] https://www.wfaa.com/article/weather/severe-weather/tornado-damages-at-least-10-homes-north-of-wichita-falls-near-red-river-texas/287-79691364-d585-43ee-841f-188d3f58eb17
+FOX 4 (Dec. 6): "at least 10 homes sustained major damage"; no injuries immediately reported. [OPENED] https://www.fox4news.com/news/teams-deployed-after-north-texas-tornado-damages-least-10-homes-near-burkburnett
+Sources disagree on when the tornado warning was issued: WFAA says 4:40 p.m., FOX 4 says around 4:30 p.m. Not used in the draft.
+Unconfirmed: the sheriff said some homes are a total loss, and two people trapped in a storm cellar got out. [SNIPPET] https://www.texomashomepage.com/news/local-news/storm-damages-thrift-homes-two-rescued-from-storm-cellar/ (host blocked, not opened)
+Two other Wichita County tornadoes the same afternoon (near Kadane Corner and northwest of Iowa Park) are confirmed by NWS Norman with rating not yet determined; the storm reports note no damage. [OPENED] same NWS Norman statement and storm report feed
+Damage estimate: none reported
+Declarations: none. No new Texas declaration in FEMA data; the most recent are still FM-5677 (Sept. 15, 2026) and DR-4935 (Sept. 1, 2026) [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15 . No new state weather declaration; newest entries on the TDEM list are dated 12/1/26 (wildfire, screwworm) [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Post-worthy: YES (criterion d, confidence HIGH). Ten homes with severe damage from one official source, repeated by three outlets that were opened. Borderline on "many structures"; the rating is preliminary.
+
+Event: Tornado (reported by the sheriff's office; not yet surveyed by NWS), east of Nacogdoches
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Nacogdoches
+What happened:
+NWS storm report, 2:42 PM CST Dec. 5, 4 E Nacogdoches, source law enforcement: "Structural damage to at least 4 homes near CR 231 and CR 229 east of Nacogdoches. Storm damage likely associated with a tornado." [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612020000&ets=202612072359
+NWS storm report, 2:39 PM CST Dec. 5, 8 SE Appleby: "Homes Damaged on CR 239." [OPENED] same storm report feed
+KTRE (Dec. 5): the Nacogdoches Sheriff's Office said a tornado touched down in the area of County Road 239; Dreams Come True Horse Ranch on County Road 229 "sustained extensive damage"; the owner said barns and fences were down and his daughter's home "appeared to be destroyed"; a barn collapsed onto a truck; no injuries reported. [OPENED] https://www.ktre.com/2026/12/05/sheriffs-office-says-tornado-touched-down-damaged-houses-nacogdoches-county/
+CBS19 (Dec. 6): "Preliminary damage assessments identified significant damage to four homes. No human injuries have been reported." A store employee described the storm destroying a nearby shop and home. [OPENED] https://www.cbs19.tv/article/news/local/storm-devastates-nacogdoches-county-homes/501-cb22b86a-d9f8-4c47-818f-9ebd6b25a2b7
+No NWS Shreveport damage survey statement as of this run; its newest statement is the Dec. 4 rainfall list. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSSHV&limit=6&fmt=text
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO. Four homes with significant damage is a few, not many; no figure, no declaration, not a coastal county. Would become a YES if a survey or the county reports many more structures.
+
+Event: Non-thunderstorm high winds, South Plains
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: gust reports from Yoakum, Bailey, Lamb, Cochran, Hockley, Lubbock, Lynn, Crosby, Dickens and Motley; damage report from Lubbock only
+What happened:
+Peak measured gust 79 mph 5 SW Matador (Motley County) at 9:52 PM CST Dec. 5; 72 mph 1 SE Ralls; 68 mph at Lubbock International Airport. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612020000&ets=202612072359
+Wind damage report, 4 S Lubbock, 8:40 PM CST Dec. 5, source broadcast media: "Reports of powerlines down resulting in loss of power in the area." [OPENED] same storm report feed
+Damage estimate: none reported
+Declarations: none
+Post-worthy: NO. Power lines only; no damaged home or business in any report.
+
+Event: Thunderstorm winds, East Texas
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Smith, Marion, Cass, Harrison, Shelby, Wood, Nacogdoches
+What happened:
+"Power pole and lines downed near Lake Palestine" 3 NE Coffee City (Smith County), 12:45 PM CST Dec. 5. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612020000&ets=202612072359
+Trees down Dec. 5 afternoon and early Dec. 6 in Marion, Cass, Harrison, Shelby, Wood and Nacogdoches counties, including "Multiple trees reported down across Eastern Marion County" and "Multiple trees reported down across the county" (Shelby). [OPENED] same storm report feed
+Damage estimate: none reported
+Declarations: none
+Post-worthy: NO. Trees and one power pole; no structures.
+
+--- DRAFT POSTS ---
+DRAFT 1: Burkburnett tornado (storm date 2026-12-05)
+
+People west of Burkburnett are sorting through what is left of their homes this week. A tornado touched down there Saturday afternoon, December 5, and crossed the Red River into Oklahoma.[1][2] The Wichita County Sheriff's Office says 10 homes have severe damage and numerous power lines were down, mostly along FM 369, Thrift and Vaughn Road, and Walker Road.[3] Nobody was hurt and everyone has been accounted for.[3] The National Weather Service in Norman has it as an EF1 for now and says its surveys are not finished.[2] Damage estimates are still being assessed.
+
+I spent thirty years in property claims. Here is what a quick inspection misses after a tornado like this one. The adjuster counts missing shingles and broken windows. He doesn't always check whether the roof lifted at the edges and settled back down. He doesn't always check whether the walls are still plumb, or whether the framing behind siding and drywall that look fine took the load. Racked door frames and new cracks at the slab get written down as old. Water that got in while the roof was open shows up later in the insulation and the wall cavities. An estimate built on what shows from the driveway comes in low.
+
+People have every right to ask that the whole house be looked at, and to question an estimate that covers only what was easy to see. The carrier writes its first number fast. Burkburnett will be living in these houses for a long time.
+
+[1] https://www.wfaa.com/article/weather/severe-weather/tornado-damages-at-least-10-homes-north-of-wichita-falls-near-red-river-texas/287-79691364-d585-43ee-841f-188d3f58eb17
+[2] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSOUN&limit=6&fmt=text (NWS Norman statement, 5:31 PM CST Dec. 6, 2026)
+[3] https://www.newschannel6now.com/2026/12/07/tornado-causes-severe-home-damage-burkburnett/
+NOTE FOR BRANDON: the EF1 rating is preliminary. Check the NWS Norman statement again before posting; if the final rating is EF2 or higher the second block should be rewritten to the structural-assessment version.
+LEGAL CHECK FOR KEVIN: whether to say what owners are entitled to under their policy or Texas law after a tornado loss (for example payment for hidden structural damage, or a reinspection on request). The draft only says people can ask and can question the estimate.
+
+--- CLAIMS AND INSURANCE NEWS ---
+TWIA, published Dec. 4, 2026: the board "will hold an interim meeting on December 15 at 1:30 p.m. CT to review catastrophe modeling information and establish a method for determining the Association's 1-in-50 Probable Maximum Loss (PML) for the 2027 storm season." The notice says the board will not consider action on TWIA rates at this meeting. Public comment is by email, in person at TWIA's Austin office, or by Zoom. [OPENED] https://www.twia.org/public-invited-to-comment-as-twia-board-meets-to-consider-catastrophe-funding-on-december-15/
+TWIA home page lists "Coming December 7: New Portal Login Process". The item itself was not opened. [OPENED] https://www.twia.org/
+Checked and unchanged: TDI's latest news release is still Nov. 30, 2026 and its latest Commissioner's bulletin is still B-0009-26 [OPENED] https://www.tdi.texas.gov/news/index.html and https://www.tdi.texas.gov/bulletins/index.html . No TDI item on the State Farm Lloyds homeowners filing.
+
+--- UPCOMING DEADLINES ---
+Dec. 8, 2026, 5 p.m.: SBA Disaster Loan Outreach Center in Horizon City "Closes permanently Tuesday, Dec. 8 at 5 p.m." [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+Dec. 29, 2026: last Individual Assistance filing date for FEMA DR-4935-TX (severe storms, straight-line winds, tornadoes and flooding, incident period July 12 to Aug. 4, 2026), as recorded in FEMA's declarations data (field lastIAFilingDate). Unchanged today. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935
+Dec. 29, 2026: SBA physical damage loan applications under FEMA-4935-DR ("Physical Loan Application Deadline Date: December 29, 2026."). [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Jan. 12, 2027: SBA physical damage loan applications, El Paso County storms of Oct. 23 to 26. The date "Jan. 12, 2027" was re-read on the SBA release today. [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+July 30, 2027: SBA economic injury loan applications under FEMA-4935-DR ("Economic Injury (EIDL) Loan Application Deadline Date: July 30, 2027."). [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Aug. 13, 2027: SBA economic injury loan applications, El Paso County storms. The date "Aug. 13, 2027" was re-read on the SBA release today. [OPENED] same SBA release as above
+
+--- NOT POST-WORTHY ---
+Nacogdoches County tornado, Dec. 5: four homes with significant damage (see above); watch for the NWS survey.
+South Plains high winds, Dec. 5: power lines down in Lubbock only (see above).
+East Texas thunderstorm winds, Dec. 5 to 6: trees and one power pole (see above).
+Borden and Scurry county tornadoes, Dec. 5: NWS Midland surveyed both (EFU and EF0, 85 mph) and says "no damage was observed during the survey". [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSMAF&limit=6&fmt=text
+Large hail, Dec. 5: 2.5 inch hail reported by a storm chaser at Muenster (Cooke County), 1.75 inch near Paducah (Cottle County), 1.25 inch near Chico and Alvord (Wise County). No report or article opened describes damage; the Gainesville and Sherman outlets' front pages had no Muenster hail story. Hail that size often damages roofs, so this is unconfirmed rather than ruled out. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612020000&ets=202612072359
+East Texas heavy rain, Dec. 3: 8.22 inches 2 SE Mount Enterprise (Rusk County) and 6.25 inches 6 SW Cushing (Nacogdoches County); two flash flood reports, both water over roads. No flooded structure reported. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSSHV&limit=6&fmt=text and the storm report feed above
+Guadalupe Pass winds, Dec. 3 and Dec. 5 to 6 (Culberson County): gusts to 75 mph at mountain sites, no damage noted. [OPENED] storm report feed above
+Coast and San Antonio: no local storm report from the Corpus Christi, Houston/Galveston or Brownsville offices in the window; the only Lake Charles report in Texas is a tree down in Newton County. NWS Austin/San Antonio's Dec. 6 wind list shows nothing near severe levels. [OPENED] storm report feed above and https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSEWX&limit=6&fmt=text
+SPC daily files for Dec. 2 through Dec. 7: Texas entries only on the Dec. 3 and Dec. 5 files, all matching the reports above. [OPENED] https://www.spc.noaa.gov/climo/reports/261205_rpts_filtered.csv (same address pattern for the other dates)
+Fire weather proclamation (East and Southeast Texas, renewed Dec. 1): still no wildfire with burned structures found. The Texas A&M Forest Service status page opened this run and shows "Current Wildfire Preparedness Level: Level 1"; its incident map could not be read from the page text. [OPENED] https://tfsweb.tamu.edu/?p=8493
+Horizon City (El Paso County) flood, Oct. 23 to 26: already drafted in the Nov. 18 digest. No FEMA major disaster declaration and no damage figure found. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15
+
+--- END OF DIGEST ---
