@@ -1,4 +1,106 @@
 BAKER LAW STORM DIGEST
 Date: 2026-12-14
-Status: RUN STARTED 2026-12-14 13:06 UTC
-If this file still says RUN STARTED, the run did not finish.
+Status: COMPLETE
+Window: 2026-12-10 to 2026-12-14
+Source access: 36 hosts opened, 2 blocked (khou.com refused its hail article with a 403, though its front page opened; ketk.com refused its front page). Neither was retried.
+New storms this run: 2 | Storms with observed damage: 3 | Post-worthy: 1 | Drafts: 1
+
+--- AT A GLANCE ---
+Look first at the Burkburnett tornado. On the evening of Dec. 9, after the last digest was written, NWS Norman raised its rating from EF1 to EF2. The Dec. 7 draft calls it an EF1 and uses the general tornado language, so I wrote a replacement draft with the EF2 structural-assessment block. If the Dec. 7 draft was already posted, this one can serve as the follow-up.
+One thing to know before posting: the NWS summary still describes the home damage in Thrift as "high end EF1" and does not say which damage earned the EF2 rating. The draft states the rating and the home count separately and does not say the homes took EF2 damage.
+New this period: storms on Sunday, Dec. 13 dropped hail from Brazoria County through Katy, Fulshear and Tomball, and hail estimated at 3 to 4 inches at Trinity. The only damage I could confirm is broken power poles and lines and wrecked vendor tents in Tomball. No source I opened reports damaged roofs, homes or vehicles from the hail, so nothing is drafted. Hail that size usually damages roofs, and the storm is less than a day old, so treat this as unconfirmed rather than ruled out. It is on the watch list.
+Not confirmed: any dollar figure for any event, and any hail damage in Trinity, Katy, Fulshear or Brazoria County.
+The TWIA board meets tomorrow, Dec. 15. The Dec. 29 FEMA and SBA dates for the summer storms disaster are unchanged.
+
+--- STORMS ---
+Event: Tornado, Burkburnett area (carried over from the Dec. 7 and Dec. 9 digests; rating upgraded, not a new storm)
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Wichita (continued into Cotton County, Oklahoma)
+What happened:
+NWS Norman damage survey statement, 9:15 PM CST Wed. Dec. 9 ("Update #2"): "Upgraded Burkburnett-Devol Tornado to EF2. Adjusted path and times of Burkburnett-Devol". [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSOUN&limit=1&fmt=text
+Same statement, "Burkburnett TX to S of Devol": rating EF2, estimated peak wind 115 to 120 mph, path length 12 miles, maximum path width 250 yards, 0 fatalities, 0 injuries. Start 5:01 PM CST Dec. 5 at 7 N Iowa Park, Wichita County; end 5:19 PM CST at 3 ESE Devol, Cotton County, OK. [OPENED] same NWS Norman statement
+Same statement, survey summary: the tornado began west of Burkburnett, "northwest of the intersection of FM368 and Van Loh Road", then moved northeast "damaging approximately 10 homes in the community of Thrift. Several of these homes suffered significant roof damage, with high end EF1 damage." It then crossed the Red River south of Devol, Oklahoma; "Additional EF1 damage was done to a home in Cotton County, Oklahoma" before it lifted after "damaging utility poles as it crossed US 70." [OPENED] same NWS Norman statement
+The statement does not say which damage point supports the EF2 rating; every damage description in the summary is EF1. It also says the information "is preliminary and subject to change". [OPENED] same NWS Norman statement
+Change from the Dec. 9 digest: rating EF1 to EF2; peak wind 105 to 110 mph to 115 to 120 mph; path 8 miles to 12 miles; start point moved from 4 W Burkburnett to 7 N Iowa Park.
+No newer local coverage found: the KAUZ front page today links no tornado story dated after Dec. 7. [OPENED] https://www.newschannel6now.com/
+Damage estimate: none reported
+Declarations: none. FEMA's newest Texas entries are still FM-5677 (Sept. 15, 2026) and DR-4935 (Sept. 1, 2026) [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15 . The newest entries on the TDEM list are still dated 12/1/26 [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Post-worthy: YES (criterion d, confidence HIGH), unchanged. New draft written because the EF2 rating changes what the post has to say.
+
+Event: Thunderstorm wind and hail, Tomball, Katy and Fulshear (new)
+Storm date: 2026-12-13 (follow-up posts are scheduled from this date)
+Counties: Harris, Fort Bend, Waller (hail also reported in Brazoria)
+What happened:
+NWS storm report, 4:10 PM CST Dec. 13, 1 W Tomball (Harris County): "A NWS employee shared a photo of damage in Tomball with 4 to 6 power poles knocked down along Hicks Street east of TX 249. Winds were estimated at 65 mph." [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612091200&ets=202612142359
+Hail reports the same afternoon, same feed: 1.75 inch 5 NW Katy (Waller County), "Golf ball sized hail reported at FM Highway 2855 and Stockdick School Road"; 1.5 inch 1 S Katy (Harris), 4 N Fulshear (Fort Bend) and 2 SW Tomball (Harris); 1.25 inch 1 W Fulshear; 1 inch 3 S Bonney (Brazoria County). None of these reports notes damage. [OPENED] same storm report feed
+Houston Chronicle (Dec. 14): CenterPoint crews "are repairing several broken poles and downed power lines"; the outage map showed "more than 3,300 without power across Houston with more than 1,000 of those customers in the Tomball area." Damage "appeared to be centered around Hicks Street in Tomball". A vendor at the Tomball German Christmas Market wrote that many vendors "lost everything"; video showed "collapsed canopy tents". [OPENED] https://www.houstonchronicle.com/news/houston-texas/trending/article/tomball-storm-power-outage-22579882.php
+FOX 26: the storm hit Tomball "around 4 p.m."; it "downed newly replaced power lines along Hicks Street, leaving more than 1,700 CenterPoint Energy customers without electricity"; the market closed early, with "scattered debris and damaged holiday displays". [OPENED] https://www.fox26houston.com/news/severe-storm-cuts-tomball-german-christmas-market-short-leaves-over-thousands-without-power
+KPRC (Dec. 14): "As of 7 p.m. Sunday night, there are more than 4600 customers without power in the Houston area." [OPENED] https://www.click2houston.com/news/local/2026/12/14/crews-work-to-restore-power-after-storms-in-tomball/
+Sources differ on wind speed and outages: NWS estimates 65 mph; the Chronicle and KPRC say gusts of 50 to 60 mph (KPRC calls them radar-indicated). The outage counts (1,700, 3,300, 4,600) are for different times and areas.
+ABC13 posted viewer videos of hail in "Katy, Fulshear, and Conroe"; the article describes no damage. [OPENED] https://abc13.com/post/video-southeast-texas-residents-share-images-hail-plummeting-sky-during-strong-storms/20158795/
+Not found: any report of a damaged home, business building, roof or vehicle. Front pages of the Katy, Fort Bend and Conroe papers had no storm damage story.
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO. The confirmed damage is utility poles, lines and festival tents. No structural damage to homes or businesses in any source opened; the Brazoria County report is hail size only.
+
+Event: Large hail, Trinity (new)
+Storm date: 2026-12-13 (follow-up posts are scheduled from this date)
+Counties: Trinity (1 inch hail also reported in Tyler and Jasper counties)
+What happened:
+NWS storm report, 5:20 PM CST Dec. 13, 3 SE Trinity, estimated 4.00 inch, source broadcast media: "Broadcast media shared a photo showing a large hailstone from the Lake L Subdivision on Trinity's east side. Hailstone size was estimated at 3 to 4 inches." [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=LSRHGX&limit=2&fmt=text
+NWS storm report, 5:20 PM CST Dec. 13, 3 E Trinity, estimated 3.00 inch: "Broadcast media shared a photo showing several large hailstones from the Westwood Shores area in Trinity. Hailstones ranged from approximately 1 to 3 inches in size." [OPENED] same NWS Houston/Galveston storm report page
+Also 1.75 inch hail in Trinity (public report, 5:25 PM CST) and quarter sized hail at Sebastopol, 8 E Trinity; 1 inch hail near Spurger (Tyler County) and north of Jasper. No report notes damage. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612091200&ets=202612142359
+The sizes are estimates from photos, not measurements.
+Not found: any news or official report of damage in Trinity. The East Texas News (Trinity County) and Huntsville Item front pages had no hail story. A web search returned no damage report. A KHOU article on the hail came up in search but the site refused it. [SNIPPET] https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO for now. There is no observed damage report, only hail sizes. What would confirm it: local news, the county or NWS reporting damaged roofs or vehicles in Westwood Shores or the Lake L subdivision, or an insured-loss estimate.
+
+Event: Tornado, east of Nacogdoches (carried over; update only, not a new storm)
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Nacogdoches
+What happened:
+NWS Shreveport damage survey statement, 8:10 PM CST Fri. Dec. 11 ("Update #6"): the end point of "Tornado #1: East of Nacogdoches TX" was extended using satellite data. Rating still EF2, peak wind 125 mph; path length now 4.24 miles (was 3.62); end 2:47 PM CST at 5 SE Appleby. The damage description is unchanged: three residences and a destroyed metal outbuilding. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSSHV&limit=1&fmt=text
+No new count of damaged homes found; the KTRE front page links no new tornado story. [OPENED] https://www.ktre.com/
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO, unchanged. Three or four homes is a few, not many; no figure, no declaration, not a coastal county. Still Brandon's call, as noted Dec. 9.
+
+--- DRAFT POSTS ---
+DRAFT 1: Burkburnett tornado, EF2 version (storm date 2026-12-05). Replaces the Dec. 7 draft.
+
+People in Thrift, west of Burkburnett, are more than a week into a recovery that will take a lot longer than that. A tornado hit there on Saturday, December 5, damaged about 10 homes, and crossed the Red River into Oklahoma.[1] The National Weather Service has now raised its rating to EF2, with peak winds of 115 to 120 mph along a 12 mile path.[1] Several of the homes had significant roof damage.[1] The Weather Service lists no deaths and no injuries.[1] Damage estimates are still being assessed.
+
+I spent thirty years in property claims. Wind at that level does more than strip shingles. It loosens the connections that hold a roof to the walls and the walls to the slab. A roof can lift at the edges and settle back down looking fine. Walls get pushed out of plumb. Framing cracks behind drywall and brick that never moved. Foundations shift. An adjuster who walks the house in an hour writes up what he can see, and the carrier pays on that estimate. These conditions require structural assessment, not a standard field adjustment.
+
+People have every right to ask that the whole loss be looked at, including the damage nobody can see from the yard. The rating went up after a second look. The estimates in Thrift deserve one too.
+
+[1] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSOUN&limit=1&fmt=text (NWS Norman damage survey statement, 9:15 PM CST Dec. 9, 2026)
+NOTE FOR BRANDON: the NWS summary rates the Thrift home damage "high end EF1" and does not say where the EF2 damage was. The draft does not claim the homes took EF2 damage. The statement is still marked preliminary. This page address returns the newest NWS Norman statement, so if a later one replaces it, the Dec. 9 text is one or two back (raise limit=1 to limit=4).
+LEGAL CHECK FOR KEVIN: whether to state what owners are entitled to under their policy or Texas law after a tornado loss (for example an engineer's inspection, or a reinspection on request). The draft only says people can ask.
+
+--- CLAIMS AND INSURANCE NEWS ---
+Nothing new since the Dec. 9 digest. Checked today: TDI's newest news release is still Dec. 7 and its newest Commissioner's bulletin is still B-0009-26; no TDI item on the State Farm Lloyds homeowners filing [OPENED] https://www.tdi.texas.gov/news/index.html and https://www.tdi.texas.gov/bulletins/index.html . TWIA's newest items are still the Dec. 7 portal login notice and the Dec. 15 meeting notice [OPENED] https://www.twia.org/ . The Governor's news links show no new weather disaster proclamation [OPENED] https://gov.texas.gov/news . The Insurance Council of Texas news page showed no dated items in its page text, so it could not be checked [OPENED] https://www.insurancecouncil.org/news
+
+--- UPCOMING DEADLINES ---
+Dec. 15, 2026: TWIA Board of Directors interim meeting on catastrophe funding. The TWIA home page today says the "meeting will be held virtually on December 15, 2026." [OPENED] https://www.twia.org/
+Dec. 29, 2026: last Individual Assistance filing date for FEMA DR-4935-TX, as recorded in FEMA's declarations data (field lastIAFilingDate, the same for all 26 county records read today). Unchanged. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935
+Dec. 29, 2026: SBA physical damage loan applications under FEMA-4935-DR ("Physical Loan Application Deadline Date: December 29, 2026."). Re-read today. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Jan. 12, 2027: SBA physical damage loan applications, El Paso County storms of Oct. 23 to 26 ("The deadline to return physical damage applications is Jan. 12, 2027"). Re-read today. [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+July 30, 2027: SBA economic injury loan applications under FEMA-4935-DR ("Economic Injury (EIDL) Loan Application Deadline Date: July 30, 2027."). Re-read today. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Aug. 13, 2027: SBA economic injury loan applications, El Paso County storms. The date "Aug. 13, 2027" is on the SBA release today; I did not re-read the sentence around it. [OPENED] same SBA release as above
+
+--- NOT POST-WORTHY ---
+Tomball, Katy and Fulshear storms, Dec. 13: power poles, lines and festival tents; no damaged homes or businesses reported (see above).
+Trinity hail, Dec. 13: hail sizes only, no damage report yet (see above).
+Nacogdoches County EF2 tornado, Dec. 5: three or four homes (see above).
+Marion County tornado, Dec. 5 (Mims Chapel): NWS Shreveport rated it EF0, 80 mph, 0.91 miles; tree damage only. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSSHV&limit=1&fmt=text and https://www.kltv.com/2026/12/11/nws-reports-tornado-hit-marion-county/
+Guadalupe Pass winds, Dec. 11 to 12 (Culberson County): gusts of 58 and 72 mph at Pine Springs, no damage noted. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612091200&ets=202612142359
+Light snow, Dec. 13: 2 inches at Texline (Dallam County), 0.1 inch west of Denver City (Yoakum County); no damage. [OPENED] same storm report feed
+Coast and San Antonio: no storm report from the Corpus Christi, Brownsville or Austin/San Antonio offices in the window. On the upper coast the only reports are the 1 inch hail near Bonney (Brazoria County) and marine wind gusts of 40 to 48 mph near High Island and Sabine Pass. The Corpus Christi TV front pages (kiiitv.com, kristv.com) carried no storm damage story. [OPENED] same storm report feed
+SPC daily files for Dec. 9 through Dec. 13: Texas entries only on the Dec. 13 file, all matching the reports above. [OPENED] https://www.spc.noaa.gov/climo/reports/261213_rpts_filtered.csv (same address pattern for the other dates)
+Muenster hail, Dec. 5 (Cooke County): still no damage report found; not searched again in depth this run.
+Fire weather proclamation (East and Southeast Texas): no wildfire with burned structures found; the Texas A&M Forest Service page still shows "Preparedness Level: Level 1". [OPENED] https://tfsweb.tamu.edu/?p=8493
+Horizon City (El Paso County) flood, Oct. 23 to 26: no FEMA declaration and no damage figure; already drafted Nov. 18. [OPENED] FEMA source above
+
+--- END OF DIGEST ---
