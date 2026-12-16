@@ -1,4 +1,80 @@
 BAKER LAW STORM DIGEST
 Date: 2026-12-16
-Status: RUN STARTED 2026-12-16T13:06:00Z
-If this file still says RUN STARTED, the run did not finish.
+Status: COMPLETE
+Window: 2026-12-13 to 2026-12-16 (Dec. 15 to 16 is new; Dec. 13 to 14 overlaps the last digest to meet the 4-day minimum)
+Source access: 32 hosts opened, 0 blocked (khou.com article pages and ketk.com were blocked on Dec. 14 and were not retried)
+New storms this run: 0 | Storms with observed damage: 3 | Post-worthy: 1 | Drafts: 0
+
+--- AT A GLANCE ---
+Nothing new qualified this period. There are no Texas storm reports of any kind for Dec. 15 or 16; the only weather was a light freeze, with no damage reported.
+The three storms with observed damage are all carried over: the Dec. 13 Tomball wind damage and the two Dec. 5 tornadoes. The one post-worthy event is still the Burkburnett tornado, which already has its EF2 draft in the Dec. 14 digest. Nothing about it changed, so there is no new draft.
+The Dec. 13 hail (Trinity, Katy, Fulshear, Tomball, Brazoria County) still has no report of a damaged roof, home or vehicle in anything I opened, three days on. It stays on the watch list. I could not confirm or rule out hail damage in Trinity; the two local papers' front pages carry no hail story and web search found nothing.
+Look first at the insurance section: the TWIA board picked its method for 2027 catastrophe funding on Dec. 15, and the Dec. 29 FEMA and SBA dates for the summer storms disaster are now 13 days out on the calendar and still have no reminder post.
+
+--- STORMS ---
+Event: Tornado, Burkburnett area (carried over; no change)
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Wichita (continued into Cotton County, Oklahoma)
+What happened:
+The newest NWS Norman survey statement is still the one issued 9:15 PM CST Wed. Dec. 9 ("Update #2"), which upgraded the "Burkburnett-Devol Tornado to EF2". No later update. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSOUN&limit=1&fmt=text
+The KAUZ front page links no tornado story newer than Dec. 7. [OPENED] https://www.newschannel6now.com/
+A web search found no damage figure and no declaration for this tornado. A Fox 4 headline in the results reads "Teams deployed after North Texas tornado damages at least 10 homes near Burkburnett"; I did not open it. [SNIPPET] https://www.fox4news.com/news/teams-deployed-after-north-texas-tornado-damages-least-10-homes-near-burkburnett
+Damage estimate: none reported
+Declarations: none. FEMA's newest Texas entries are still FM-5677 (declared 2026-09-15) and DR-4935 (declared 2026-09-01) [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15 . The state list has new entries dated 12/11/26 and 12/13/26, but they are renewals of older disasters, not this storm (see insurance news) [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Post-worthy: YES (criterion d, confidence HIGH), unchanged. No new draft: the EF2 draft in the Dec. 14 digest stands and nothing material changed.
+
+Event: Thunderstorm wind and hail, Houston area and Trinity (carried over from the Dec. 14 digest; not a new storm)
+Storm date: 2026-12-13 (follow-up posts are scheduled from this date)
+Counties: Harris, Fort Bend, Waller, Brazoria, Montgomery, Trinity, San Jacinto
+What happened:
+The NWS storm report feed for Dec. 13 through 16 holds 27 Texas reports; none is dated after the morning of Dec. 14, and the Dec. 14 entries are trace snow in Grayson County. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612130000&ets=202612162359
+Reports from Dec. 13 that the last digest did not list, same feed: 1.25 inch hail 3 NE West Columbia (Brazoria County), "Verified by picture."; 1.75 inch hail 6 SE Trinity (San Jacinto County), "mPING report."; and two wind damage reports near Willis (Montgomery County), "Trees down." and "Trees down in Walnut Cove neighborhood." None describes damage to a structure. [OPENED] same storm report feed
+Still in the feed unchanged: 4 to 6 power poles down on Hicks Street in Tomball, and hail estimated at 3 to 4 inches at Trinity (Lake L Subdivision) from a broadcast media photo. [OPENED] same storm report feed
+Not found: any report of a damaged roof, home, business or vehicle. Front pages checked today with no hail or storm damage story: East Texas News (Trinity County), Huntsville Item, The Facts (Brazoria County), Houston Chronicle, KPRC, FOX 26, KHOU. [OPENED] https://www.easttexasnews.com/ , https://www.itemonline.com/ , https://www.thefacts.com/ , https://www.houstonchronicle.com/ , https://www.click2houston.com/ , https://www.fox26houston.com/ , https://www.khou.com/
+ABC13's front page still links only its Dec. 13 viewer hail videos story. [OPENED] https://abc13.com/
+Two web searches (Trinity; Katy, Fulshear and Tomball) returned no coverage of this storm at all.
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO. Confirmed damage is still utility poles, lines, festival tents and trees. The Brazoria County reports are hail sizes only. What would confirm it: news, county or NWS reports of damaged roofs or vehicles, or an insured-loss figure.
+
+Event: Tornado, east of Nacogdoches (carried over; no change)
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Nacogdoches
+What happened:
+NWS Shreveport issued "Update #7" at 6:12 PM CST Tue. Dec. 15. The update adds three Louisiana tornadoes. The Nacogdoches entry is the same as in Update #6: EF2, 125 mph, 4.24 miles, 275 yards wide, 0 fatalities, 0 injuries. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSSHV&limit=1&fmt=text
+The KTRE front page links no new tornado story. [OPENED] https://www.ktre.com/
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO, unchanged. Three residences is a few, not many; no figure, no declaration, not a coastal county. Still Brandon's call.
+
+--- DRAFT POSTS ---
+No drafts this period.
+
+--- CLAIMS AND INSURANCE NEWS ---
+TWIA catastrophe funding: the TWIA board "met virtually on December 15 to establish a method for determining the Association's 1-in-50 Probable Maximum Loss (PML) for the 2027 storm season." It chose a blend of four commercial catastrophe models, with the highest and lowest results weighted 15% each and the other two 35% each, using "long-term hurricane frequency assumptions." The release says the Insurance Commissioner "may approve the Board's selected method or may adopt a different method for the Board by February 1, 2027," and that the board is expected to finalize the 2027 funding level "at its quarterly meeting on February 23, 2027." No rate action. [OPENED] https://www.twia.org/twia-board-establishes-method-for-determining-2027-catastrophe-funding/
+State disaster proclamation renewed for the July 2026 storms: on Dec. 11 the Governor renewed the proclamation for "the severe storms event that began on July 13, 2026, that included heavy rainfall and flash flooding." The county list in the renewal includes Bexar, Brazoria, Galveston, Jackson, Matagorda and Victoria. This is a renewal of an old disaster, not a new storm. The document is a scanned image that I read by eye. [OPENED] https://cdn.prod.website-files.com/5fcfde680bd548c23d797aef/6b201d09c7b82a5ba0259492_DISASTER%20July%202026%20Texas%20severe%20storms%20proc%20IMAGE%2012-11-2026.pdf
+The state list also shows entries dated 12/13/26 for "Hill Country/Central Texas Flooding", "Drought" and "Border". From their file names these are renewals too; I did not open those three documents. [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Checked, nothing relevant: TDI's only new release (Dec. 14) is about life and health rate reviews; the newest Commissioner's bulletin is still B-0009-26; nothing on the State Farm Lloyds homeowners filing. [OPENED] https://www.tdi.texas.gov/news/2026/tdi12142026.html and https://www.tdi.texas.gov/bulletins/index.html
+
+--- UPCOMING DEADLINES ---
+Dec. 29, 2026: last Individual Assistance filing date for FEMA DR-4935-TX, as recorded in FEMA's declarations data (field lastIAFilingDate, the same on all 26 county records read today). Unchanged. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935
+Dec. 29, 2026: SBA physical damage loan applications under FEMA-4935-DR ("Physical Loan Application Deadline Date: December 29, 2026."). Re-read today. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Jan. 12, 2027: SBA physical damage loan applications, El Paso County storms ("The deadline to return physical damage applications is Jan. 12, 2027"). Re-read today. [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+Feb. 1, 2027: date by which the Insurance Commissioner may approve or replace the TWIA board's funding method (quoted above). [OPENED] https://www.twia.org/twia-board-establishes-method-for-determining-2027-catastrophe-funding/
+Feb. 23, 2027: TWIA board quarterly meeting, "at the Moody Gardens Hotel in Galveston." [OPENED] https://www.twia.org/
+July 30, 2027: SBA economic injury loan applications under FEMA-4935-DR ("Economic Injury (EIDL) Loan Application Deadline Date: July 30,"; the year falls on the next line of the notice and I did not re-read it today, it read 2027 on Dec. 14). [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Aug. 13, 2027: SBA economic injury loan applications, El Paso County storms ("The deadline to return economic injury applications is Aug. 13, 2027"). Re-read today. [OPENED] same SBA release as above
+
+--- NOT POST-WORTHY ---
+Houston area and Trinity storms, Dec. 13: poles, lines, tents and trees; hail sizes only; no damaged homes or businesses reported (see above).
+Nacogdoches County EF2 tornado, Dec. 5: three residences (see above).
+Freeze, Dec. 15 to 16: NWS Houston/Galveston listed low temperatures "at or below freezing" on Dec. 15 (29 to 32 F in the entries I read); no damage reported. Coastal Bend and San Antonio stations carried freeze warning and light freeze stories only. A forecast or a cold morning is not damage. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSHGX&limit=1&fmt=text , https://www.kiiitv.com/ , https://www.ksat.com/
+Trace snow, Grayson County, Dec. 14 (Gunter, Howe, Denison): no damage. [OPENED] storm report feed above
+SPC daily files for Dec. 14, 15 and 16: no Texas entries. [OPENED] https://www.spc.noaa.gov/climo/reports/261214_rpts_filtered.csv (same address pattern for 261215 and 261216)
+Coast and San Antonio: no storm report from the Corpus Christi, Brownsville or Austin/San Antonio offices in the window. KRIS has a Dec. 16 story on Three Rivers repairing its water plant after "July's flooding"; that is the old July event, not new damage. [OPENED] https://www.kristv.com/news/local-news/in-your-neighborhood/live-oak-county/three-rivers-approves-water-treatment-plant-repairs-pursues-fema-reimbursement-after-july-flooding
+Muenster hail, Dec. 5 (Cooke County): a web search again found no damage report.
+Dec. 5 to 6 outbreak, loss estimate: a Cotality write-up of the outbreak gives no dollar figure and describes hail damage in Oklahoma City, not Texas. [OPENED] https://www.cotality.com/hazard-hq/rare-december-outbreak-brings-massive-hail-to-oklahoma-city
+Fire weather proclamation (East and Southeast Texas): no wildfire with burned structures found; "Current Wildfire Preparedness Level: Level 1". [OPENED] https://tfsweb.tamu.edu/?p=8493
+Horizon City (El Paso County) flood, Oct. 23 to 26: no FEMA declaration and no damage figure; already drafted Nov. 18. [OPENED] FEMA source above
+
+--- END OF DIGEST ---
