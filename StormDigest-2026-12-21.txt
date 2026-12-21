@@ -1,4 +1,90 @@
 BAKER LAW STORM DIGEST
 Date: 2026-12-21
-Status: RUN STARTED 2026-12-21T13:05:57Z
-If this file still says RUN STARTED, the run did not finish.
+Status: COMPLETE
+Window: 2026-12-16 to 2026-12-21 (Dec. 17 to 21 is new; Dec. 16 is re-covered because the last run finished before that day's wind reports were filed)
+Source access: 32 hosts opened, 4 blocked (easttexasnews.com 403, the Trinity County paper; amarillo.com and caller.com returned 402; tpr.org did not answer). fema.gov's data service opened, but its press release pages refused the reader (403).
+New storms this run: 1 | Storms with observed damage: 3 | Post-worthy: 1 | Drafts: 0
+
+--- AT A GLANCE ---
+Look first at the Dec. 29 FEMA date. FEMA's own data now lists the last Individual Assistance filing date for the summer storms disaster (DR-4935-TX) as Jan. 28, 2027, not Dec. 29, 2026. I could not find a FEMA, state or news announcement of an extension, and the SBA notice still says December 29, 2026. Treat the FEMA date as changed in the data but not yet announced, and do not post a date until someone confirms it.
+No storm damaged property in Texas in this window. There are no Texas storm reports at all for Dec. 17 through 21. The one new event is a Panhandle wind day on Dec. 16 (gusts to 68 mph) with no damage reported. The three storms counted as having observed damage are all carried over from earlier digests.
+Burkburnett: NWS Norman issued Update #3 on Dec. 18. The path is now 13 miles, not 12. The Dec. 14 draft says "a 12 mile path", so change that one number if it has not been posted. No new draft.
+Still not confirmed: any roof, home or vehicle damage from the Dec. 13 hail, and any dollar figure for any event.
+Ahead, as context only: the Storm Prediction Center has a slight risk of severe storms for Tuesday, Dec. 22. That is a forecast, not damage.
+
+--- STORMS ---
+Event: Tornado, Burkburnett area (carried over; survey updated)
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Wichita (continued into Cotton County, Oklahoma)
+What happened:
+NWS Norman issued "NWS Damage Survey for 12/5/26 Tornado Event - Update #3" at 12:50 PM CST Fri. Dec. 18. It says it "adjusted paths of the tornadoes near Burkburnett TX" among others. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSOUN&limit=1&fmt=text
+The entry, now titled "Burkburnett Texas to west of Randlett Oklahoma": EF2, estimated peak wind 115 to 120 mph, path length 13 miles (was 12), maximum width 250 yards, 0 fatalities, 0 injuries. Start 5:01 PM CST at 6 N Iowa Park, Wichita County (was 7 N); end 5:19 PM CST at 3 ESE Devol, Cotton County, OK. [OPENED] same NWS Norman statement
+The summary now says where the EF2 damage was: the tornado went "partially debarking some trees (EF2) along Morgan Road" and "an outbuilding was destroyed (EF2) and storage containers were displaced hundreds of yards near FM368." [OPENED] same statement
+Homes: "A number of homes were damaged near the community of Thrift to the northwest of Burkburnett. Several of these homes suffered significant roof damage, with high end EF1 damage." This update does not repeat a count of homes. [OPENED] same statement
+Same statement adds a separate tornado "Northwest of Iowa Park": EF0, around 65 mph, 0.2 miles, 20 yards wide, start 6 WNW Iowa Park, Wichita County. Its summary says "No damage is known to have occurred". [OPENED] same statement
+The KAUZ front page carries no new tornado damage story. [OPENED] https://www.newschannel6now.com/
+Damage estimate: none reported
+Declarations: none. FEMA's newest Texas entries are still FM-5677 (declared 2026-09-15) and DR-4935 (declared 2026-09-01) [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15 . The state list is unchanged since Dec. 16; its newest entries are dated 12/13/26 [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Post-worthy: YES (criterion d, confidence HIGH), unchanged. No new draft; a path length change is not material. CORRECTION TO THE DEC. 14 DRAFT: it says "along a 12 mile path"; the current NWS figure is 13 miles. Its footnote address now returns Update #3. The draft's "about 10 homes" came from the Dec. 9 statement and is not in Update #3. The draft still does not claim the homes took EF2 damage, which matches the new text.
+
+Event: Thunderstorm wind and hail, Houston area and Trinity (carried over; no change)
+Storm date: 2026-12-13 (follow-up posts are scheduled from this date)
+Counties: Harris, Fort Bend, Waller, Brazoria, Montgomery, Trinity, San Jacinto
+What happened:
+Nothing new. No report of a damaged roof, home, business or vehicle on the front pages of the Houston Chronicle, KPRC, ABC13 or The Facts (Brazoria County). [OPENED] https://www.houstonchronicle.com/ , https://www.click2houston.com/ , https://abc13.com/ , https://www.thefacts.com/
+The Trinity County paper refused the reader today (403), so Trinity was not rechecked there. [blocked] https://www.easttexasnews.com/
+Two web searches returned only a neighborhood site's advice articles about the Dec. 13 hail around Katy, Fulshear and northwest Houston. I did not open them; the site is not a source I would rely on and the summaries describe hail, not damaged property. Nothing for Trinity. [SNIPPET] https://myneighborhoodnews.com/hail-damage-in-fulshear-what-homeowners-should-do-after-sundays-severe-houston-storms
+The Insurance Council of Texas news page lists nothing newer than "News to Know - Dec. 7, 2026". [OPENED] https://www.insurancecouncil.org/news
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO. Confirmed damage is still utility poles, lines, festival tents and trees. What would confirm it: news, county or NWS reports of damaged roofs or vehicles, or an insured-loss figure.
+
+Event: Tornado, east of Nacogdoches (carried over; no change)
+Storm date: 2026-12-05 (follow-up posts are scheduled from this date)
+Counties: Nacogdoches
+What happened:
+The newest NWS Shreveport survey statement (5:04 PM CST Thu. Dec. 17) is titled "NWS Damage Survey for 12/03/26 Tornado Event" and covers a Winn Parish, Louisiana tornado. It is not about Nacogdoches. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSSHV&limit=1&fmt=text
+The KTRE front page links no new tornado story. [OPENED] https://www.ktre.com/
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO, unchanged. Three residences in earlier reporting is a few, not many; no figure, no declaration, not a coastal county.
+
+Event: High wind (non-thunderstorm), Texas Panhandle and South Plains (new this run)
+Storm date: 2026-12-16 (follow-up posts are scheduled from this date)
+Counties: Gray, Collingsworth, Hansford, Moore, Potter, Randall, Hall, Swisher and others in the storm report feed
+What happened:
+The NWS storm report feed holds 36 Texas wind gust reports for Dec. 16, all "NON-TSTM WND GST", from 58 to 68 mph. The highest: 68 mph 5 N McLean (Gray County), 67 mph 3 W Dozier (Collingsworth County), 66 mph at Palo Duro Reservoir (Hansford County). These are instrument readings. None describes damage. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612140600&ets=202612212359
+No wind damage story on the Amarillo or Lubbock station front pages. [OPENED] https://www.newschannel10.com/ , https://abc7amarillo.com/ , https://www.kcbd.com/
+KFDA reported a grass fire in Hemphill County on Dec. 17 that crews were "mopping up"; the story mentions no structures. [OPENED] https://www.newschannel10.com/2026/12/17/crews-mopping-up-grass-fire-near-highway-60-w-county-road-s-hemphill-county/
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO. Wind speeds only; no observed property damage.
+
+--- DRAFT POSTS ---
+No drafts this period.
+
+--- CLAIMS AND INSURANCE NEWS ---
+FEMA filing date for the summer storms disaster appears to have moved. FEMA's declarations data for DR-4935-TX now shows lastIAFilingDate 2027-01-28 on all 26 county records (record refresh stamp 2026-12-18). On Dec. 16 the same field read 2026-12-29. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935
+I could not confirm this anywhere else. FEMA's disaster page for 4935 opened but shows no deadline text; FEMA's press release pages refused the reader. The Governor's news page shows no extension release. A web search found no announcement and still returned the Dec. 29 date. [OPENED] https://www.fema.gov/disaster/4935 and https://gov.texas.gov/news
+The SBA notice is unchanged and still reads "Physical Loan Application Deadline Date: December 29, 2026." The Federal Register shows no newer SBA or FEMA notice for this disaster. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm and https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions%5Bterm%5D=%22FEMA-4935-DR%22
+Wildfire readiness: the Texas A&M Forest Service page now reads "Current Wildfire Preparedness Level: Level 2" (it read Level 1 on Dec. 16). No wildfire with burned structures found. [OPENED] https://tfsweb.tamu.edu/?p=8493
+Checked, nothing new: TWIA's newest item is still the Dec. 15 funding method release; TDI's newest release is still Dec. 14 and its newest bulletin is still B-0009-26. [OPENED] https://www.twia.org/ , https://www.tdi.texas.gov/news/index.html , https://www.tdi.texas.gov/bulletins/index.html
+
+--- UPCOMING DEADLINES ---
+Dec. 29, 2026: SBA physical damage loan applications under FEMA-4935-DR ("Physical Loan Application Deadline Date: December 29, 2026."). Re-read today. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Dec. 29, 2026 or Jan. 28, 2027 (sources disagree): FEMA Individual Assistance filing for DR-4935-TX. FEMA's data field now reads 2027-01-28 [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935 . Earlier digests read 2026-12-29 in the same field, and web search summaries still give December 29, 2026 [SNIPPET] https://wisevoter.com/world/us/tx/2026/12/02/fema-december-29-deadline-texas-storm-aid . No announcement of an extension was found.
+Jan. 12, 2027: SBA physical damage loan applications, El Paso County storms ("The deadline to return physical damage applications is Jan. 12, 2027."). Re-read today. [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+Feb. 23, 2027: TWIA board meeting, "will be held on February 23, 2027 at the Moody Gardens Hotel in Galveston." [OPENED] https://www.twia.org/
+July 30, 2027: SBA economic injury loan applications under FEMA-4935-DR. Today's read shows "Economic Injury (EIDL) Loan Application Deadline Date: July 30," with the year on the next line; earlier digests read it as 2027. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Aug. 13, 2027: SBA economic injury loan applications, El Paso County storms ("The deadline to return economic injury applications is Aug. 13, 2027."). Re-read today. [OPENED] same SBA release as above
+
+--- NOT POST-WORTHY ---
+Panhandle and South Plains high wind, Dec. 16: gust readings only, no damage reported (see above).
+Houston area and Trinity hail and wind, Dec. 13: poles, lines, tents and trees; no damaged homes or businesses reported (see above).
+Nacogdoches County EF2 tornado, Dec. 5: no change (see above).
+Dec. 17 to 21, whole state: zero Texas entries in the NWS storm report feed and in the SPC daily files for Dec. 17, 18, 19, 20 and 21. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612170000&ets=202612212359 and https://www.spc.noaa.gov/climo/reports/261217_rpts_filtered.csv (same address pattern for 261218 through 261221)
+Coast and San Antonio: no storm damage story on the front pages of KIII, KRIS, the Victoria Advocate, the Galveston County Daily News, KBMT or KSAT. The newest NWS Corpus Christi statement is a Dec. 12 note on November rainfall records. [OPENED] https://www.kiiitv.com/ , https://www.kristv.com/ , https://www.victoriaadvocate.com/ , https://www.galvnews.com/ , https://www.12newsnow.com/ , https://www.ksat.com/ , https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSCRP&limit=1&fmt=text
+Muenster hail, Dec. 5 (Cooke County): no damage report found in five runs; dropped from the watch list today as planned.
+Forecast only: SPC's Day 2 outlook issued Dec. 21 has "A SLIGHT RISK OF SEVERE THUNDERSTORMS FROM PORTIONS OF THE CENTRAL AND SOUTHERN PLAINS INTO THE LOWER MISSISSIPPI VALLEY AND CENTRAL GULF COAST" for Tuesday afternoon through Tuesday night, with "large hail, damaging winds, and a few tornadoes". Not damage. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=SWODY2&limit=1&fmt=text
+
+--- END OF DIGEST ---
