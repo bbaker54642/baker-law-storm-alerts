@@ -1,4 +1,99 @@
 BAKER LAW STORM DIGEST
 Date: 2026-12-23
-Status: RUN STARTED 2026-12-23T13:06:08Z
-If this file still says RUN STARTED, the run did not finish.
+Status: COMPLETE
+Window: 2026-12-21 to 2026-12-23 (Dec. 22 and 23 are new; Dec. 21 is re-covered because the last run finished before that day's reports could be filed. Run ended about 14:00 UTC Dec. 23, so later reports for today are not in.)
+Source access: 39 hosts opened, 5 blocked (elpasotimes.com, ktsm.com, everythinglubbock.com and bigcountryhomepage.com returned 403; silsbeebee.com, the Hardin County paper, did not answer)
+New storms this run: 5 | Storms with observed damage: 3 | Post-worthy: 1 | Drafts: 1
+(The three damage storms are all new this run. Carried-over storms from earlier digests are listed in one line each under NOT POST-WORTHY and are not counted here.)
+
+--- AT A GLANCE ---
+Look first at the Jasper County tornado. On Tuesday evening, Dec. 22, a tornado hit the Evadale and Buna areas of southern Jasper County. One woman died, and the sheriff's office puts the preliminary count at 100 to 150 homes damaged. The county judge issued a local disaster declaration. One draft is below, confidence HIGH.
+Three things about it are not yet known: the National Weather Service has not published a survey or a rating, there is no dollar figure, and there is no state or federal declaration. If the rating comes back EF2 or higher, the draft should be rewritten with the structural-assessment block; I did not use that block because no rating exists.
+The same storm system did lesser damage elsewhere: roofs blown off four apartments in Central El Paso, power lines down in Lubbock, snapped power poles at Turkey, and RVs overturned at Lake Stamford. None of those meets the post criteria.
+Hail up to 2.75 inches fell at Aubrey in Denton County on Tuesday night. I found no report of damaged roofs or vehicles in anything I opened, but it is less than a day old. It is on the watch list.
+The SBA physical damage loan date for the summer storms disaster is still Dec. 29, 2026. FEMA's data still shows Jan. 28, 2027 for Individual Assistance and there is still no announcement of an extension.
+
+--- STORMS ---
+Event: Tornado, Evadale and Buna (new this run)
+Storm date: 2026-12-22 (follow-up posts are scheduled from this date)
+Counties: Jasper; also Hardin and Newton per local reporting
+What happened:
+NWS Lake Charles storm reports, Jasper County, evening of Dec. 22 local time (times in the feed are UTC Dec. 23): 00:38 UTC, 4 N Evadale, "Tornadic debris signature observed on KLCH radar."; 00:47 UTC, 2 S Buna, "Numerous photos and videos of significant damage to structures to the southeast of Buna along TX Highway 62, FM 2938, and FM 253 posted to social media. Time estimated by radar."; 00:54 UTC, 4 E Buna, "Tornado on the ground." [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612210000&ets=202612232359
+KFDM, citing Sheriff Chuck Havard and County Judge Mark Allen: "one woman killed, at least one other victim critical but stable, an estimated 100-150 homes damaged, and 'catastrophic' damage to the Evadale paper mill". The woman "was critically injured at the paper mill and later died at a hospital". [OPENED] https://kfdm.com/news/local/breaking-tornado-touches-down-south-of-buna
+KPRC quotes the sheriff's office: "Preliminary estimates indicate that between 100 and 150 homes have sustained damage, with the full extent of the destruction still being assessed." [OPENED] https://www.click2houston.com/news/local/2026/12/23/major-damage-reported-in-jasper-county-as-tornado-moves-through/
+ABC13 and KTRE word the same count as "more than one hundred homes" and "more than 100 homes". [OPENED] https://abc13.com/post/dead-more-100-homes-damaged-jasper-county-tornado-sheriff-says/20189719/ and https://www.ktre.com/2026/12/23/several-critical-injuries-among-storm-damage-jasper-county/
+KFDM: "The judge has issued a Disaster Declaration." KTRE: "The declaration states there has been widespread or severe property damage and potential injury and loss of life." This is a county declaration. [OPENED] same KFDM and KTRE pages
+12News, from Judge Allen on Wednesday morning: "The tornado struck around 7 p.m., first hitting Hardin County, where it destroyed two homes. It then lifted, crossed the river and came back down just south of the paper mill, leaving a path stretching about 15 miles, reaching just past Texas 62 in Buna." Also: "A warehouse and several other buildings in the Evadale area were also damaged." The path length is the judge's description, not an NWS survey figure. [OPENED] https://www.12newsnow.com/article/weather/severe-weather/jasper-county-judge-mark-allen-update-deadly-tornado-buna-evadale/502-2d24a8be-4060-4c5c-9448-73743c59a30c
+KFDM: the sheriff's office says the tornado moved "from the paper mill in a northeasterly direction through the Gum Slough and Callier Loop areas before entering Newton County, where it dissipated." It "blew over 18-wheelers in Evadale". [OPENED] same KFDM page
+12News: several rail cars were overturned; a mill worker told the station the tornado "completely destroyed the west guard tower". [OPENED] https://www.12newsnow.com/article/weather/severe-weather/tornado-touches-down-just-south-beaumont/502-53885433-53f1-41e1-a2a8-eed54c51e057
+Buna ISD opened the Buna Junior High gym as an emergency shelter. [OPENED] https://www.12newsnow.com/article/weather/severe-weather/buna-junior-high-gym-opens-as-shelter-after-tornado-causes-injuries-major-damage-in-southern-jasper-county-tx/502-c6803b76-0b3f-4775-a36a-90213dbf8adc
+Timing disagreement: the Houston Chronicle says the tornado touched down "Tuesday afternoon". The NWS reports, 12News, KFDM and KPRC all put it in the evening, around 7 p.m. [OPENED] https://www.houstonchronicle.com/news/houston-texas/trending/article/houston-storms-grand-parkway-outages-22594870.php
+No NWS survey or rating yet. The newest NWS Lake Charles public statement is dated Dec. 17 and is about a radio outage. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSLCH&limit=1&fmt=text
+Damage estimate: none reported
+Declarations: County: Jasper County Judge issued a disaster declaration [OPENED] KFDM and KTRE pages above. State: none found; the Governor's news page lists no tornado proclamation and the state's active list has no entry for it [OPENED] https://gov.texas.gov/news and https://www.tdem.texas.gov/disasters/active-disaster-declarations . Federal: none; FEMA's newest Texas entries are still FM-5677 (2026-09-15) and DR-4935 (2026-09-01) [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=state%20eq%20'TX'&$orderby=declarationDate%20desc&$top=15
+Post-worthy: YES (criterion d, confidence HIGH). The home count is a preliminary sheriff's office estimate, read on four outlets.
+
+Event: Thunderstorm wind, Lubbock, South Plains and Rolling Plains (new this run)
+Storm date: 2026-12-22 (follow-up posts are scheduled from this date)
+Counties: Lubbock, Hall, Haskell, Hockley, Motley and others in the storm report feed
+What happened:
+NWS reports for the afternoon of Dec. 22: gust of 76 mph at Lubbock International Airport; 90 mph at 2 SW Turkey (Hall County), West Texas Mesonet. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612210000&ets=202612232359
+Damage reports in the same feed: Lubbock, "Powerlines broken at 47th and Salem", "Powerlines down across Slide Road", "Power lines blown down in the vicinity of 14th-16th St. and Chicago St."; Turkey, "Several large wooden power poles snapped at the base, and several large tree branches down."; Haskell County, "Haskell FD reported 6 RVs blown over with 8 total moved at Lake Stamford RV Park. No injuries." [OPENED] same feed
+KCBD: "as many as 4,000 customers without power"; "The wind took down power lines and damaged equipment across the area." No damaged homes or businesses are mentioned. [OPENED] https://www.kcbd.com/2026/12/22/wind-storm-causes-power-outages-across-lubbock-south-plains/
+Damage estimate: none reported
+Declarations: none (same FEMA and TDEM sources as above) [OPENED]
+Post-worthy: NO. Power lines, poles, trees and RVs; no report of damaged homes or businesses, no figure.
+
+Event: High wind, Central El Paso (new this run)
+Storm date: 2026-12-22 (follow-up posts are scheduled from this date)
+Counties: El Paso
+What happened:
+NWS El Paso report, 22:05 UTC Dec. 22, 1 W Fort Bliss: "911 reports and social media reports show part of an apartment building's roof blew off in the winds." [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612210000&ets=202612232359
+KFOX: the El Paso Fire Department "said crews responded to 4015 Morehead Ave. after strong wind gusts blew the roof off four apartments." One person was inside; no injuries; the Red Cross is helping displaced residents. "The home next to the apartments also sustained damage from roof debris". [OPENED] https://kfoxtv.com/news/local/roof-collapses-at-central-el-paso-home-amid-strong-winds
+NWS El Paso's wind list shows 62 mph gusts near Fort Bliss on the afternoon of Dec. 22. [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSEPZ&limit=1&fmt=text
+Damage estimate: none reported
+Declarations: none (same sources as above) [OPENED]
+Post-worthy: NO. One apartment building and one neighboring home; a few structures, not many.
+
+--- DRAFT POSTS ---
+DRAFT 1: Jasper County tornado (HIGH confidence; rating pending)
+
+People in Buna and Evadale are spending Christmas week sorting through what a tornado left behind. It hit southern Jasper County on Tuesday evening, Dec. 22.[1] One woman died after she was critically injured at the Evadale paper mill, and another person was in critical but stable condition.[2] The sheriff's office puts its preliminary estimate at 100 to 150 homes damaged and says the full extent is still being assessed.[3] The county judge issued a disaster declaration, and the Buna Junior High gym opened as a shelter.[2][4] The National Weather Service has not released a rating yet, and damage estimates are still being assessed.[5]
+
+I've seen what a fast inspection does after a tornado. The adjuster photographs the missing shingles, the broken windows and the tree on the carport, then writes an estimate for what shows. What doesn't show is where the money is. A roof can lift at the edges and settle back down with its connections loosened. Walls can be pushed out of plumb. Framing can crack behind siding and drywall that look fine. Rain gets in and soaks the insulation and the subfloor. An estimate built only on visible damage leaves all of that out, and the carrier pays on the estimate.
+
+People are entitled to have the whole loss looked at and paid under the policy they bought, including the damage nobody can see from the driveway. Buna and Evadale will rebuild with what the carriers pay, not with what the storm cost.
+
+[1] https://www.12newsnow.com/article/weather/severe-weather/tornado-touches-down-just-south-beaumont/502-53885433-53f1-41e1-a2a8-eed54c51e057
+[2] https://kfdm.com/news/local/breaking-tornado-touches-down-south-of-buna
+[3] https://www.click2houston.com/news/local/2026/12/23/major-damage-reported-in-jasper-county-as-tornado-moves-through/
+[4] https://www.12newsnow.com/article/weather/severe-weather/buna-junior-high-gym-opens-as-shelter-after-tornado-causes-injuries-major-damage-in-southern-jasper-county-tx/502-c6803b76-0b3f-4775-a36a-90213dbf8adc
+[5] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSLCH&limit=1&fmt=text
+NOTE FOR BRANDON: check for an NWS Lake Charles survey before posting. Once a rating is published, the sentence at footnote 5 is out of date. If the rating is EF2 or higher, the middle block should be replaced with the structural-assessment version.
+LEGAL CHECK FOR KEVIN: the sentence "People are entitled to have the whole loss looked at and paid under the policy they bought" is a general statement with no source behind it. Confirm the wording or cut it.
+
+--- CLAIMS AND INSURANCE NEWS ---
+Nothing new on the Dec. 29 / Jan. 28 question. FEMA's data for DR-4935-TX still shows lastIAFilingDate 2027-01-28 on all 26 county records (refresh stamp 2026-12-18). The Governor's news page shows no extension release, and the Federal Register shows no notice for this disaster newer than Nov. 12. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935 , https://gov.texas.gov/news , https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions%5Bterm%5D=%22FEMA-4935-DR%22
+State disaster list: three entries now carry the date 12/21/26 (Wildfire, New World Screwworm, Diesel Fuel). On Dec. 21 the newest date on the list was 12/13/26. I read only the list, not the proclamations, so I cannot say what changed in them. None concerns the Jasper County tornado. [OPENED] https://www.tdem.texas.gov/disasters/active-disaster-declarations
+Checked, nothing new: TWIA's newest item is still the 2027 catastrophe funding release; TDI's newest release is still Dec. 14; the Insurance Council of Texas lists nothing newer than Dec. 7. No insurer or industry statement about the Jasper County tornado was found. [OPENED] https://www.twia.org/ , https://www.tdi.texas.gov/news/index.html , https://www.insurancecouncil.org/news
+
+--- UPCOMING DEADLINES ---
+Dec. 29, 2026: SBA physical damage loan applications under FEMA-4935-DR ("Physical Loan Application Deadline Date: December 29, 2026."). Re-read today. [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Dec. 29, 2026 or Jan. 28, 2027 (unresolved): FEMA Individual Assistance filing for DR-4935-TX. FEMA's data field reads 2027-01-28; the same field read 2026-12-29 through Dec. 16; no announcement found. [OPENED] https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204935
+Jan. 12, 2027: SBA physical damage loan applications, El Paso and Hudspeth counties, Oct. 23 to 26 storms ("The deadline to return physical damage applications is Jan. 12, 2027."). Re-read today. [OPENED] https://legacy.sba.gov/article/2026/11/17/sba-offers-relief-texas-businesses-private-nonprofits-residents-affected-adverse-weather
+Feb. 23, 2027: TWIA board meeting, "will be held on February 23, 2027 at the Moody Gardens Hotel in Galveston." [OPENED] https://www.twia.org/
+July 30, 2027: SBA economic injury loan applications under FEMA-4935-DR ("Economic Injury (EIDL) Loan Application Deadline Date: July 30, 2027."). [OPENED] https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23016.htm
+Aug. 13, 2027: SBA economic injury loan applications, El Paso and Hudspeth counties ("The deadline to return economic injury applications is Aug. 13, 2027."). [OPENED] same SBA release as above
+
+--- NOT POST-WORTHY ---
+Lubbock, South Plains and Rolling Plains wind, Dec. 22: power lines, poles and RVs only (see above).
+Central El Paso wind, Dec. 22: one apartment building and one home (see above).
+Hail, Denton and Collin counties, night of Dec. 22 (new): NWS reports of 2.75 inch hail at Aubrey ("HAM Radio reports baseball sized hail in Aubrey proper"), 2 inch at Krugerville, 1.5 inch southeast of Prosper. Hail size only. No damage story found on the front pages of WFAA, NBC 5, FOX 4, CBS Texas, the Dallas Morning News or the Denton Record-Chronicle. Hail this size usually damages roofs and vehicles, so this is unconfirmed, not ruled out. [OPENED] https://mesonet.agron.iastate.edu/geojson/lsr.geojson?states=TX&sts=202612210000&ets=202612232359 , https://www.wfaa.com/ , https://www.nbcdfw.com/ , https://www.fox4news.com/ , https://www.cbsnews.com/texas/ , https://www.dallasnews.com/ , https://dentonrc.com/
+Houston area storms, early Dec. 23 (new): NWS gust reports of 69 mph 4 W Jersey Village and 63 mph at Bush Intercontinental; the Chronicle reports high water on the Grand Parkway and "55,000 CenterPoint customers" without power. No damaged structures reported. Still developing at run time. [OPENED] same NWS feed and https://www.houstonchronicle.com/news/houston-texas/trending/article/houston-storms-grand-parkway-outages-22594870.php
+Smaller reports from the same system, no damage described: 1 to 1.25 inch hail near Luling and in Bastrop County early Dec. 23; 1 inch hail at McLean; tree limbs down in Rusk; a 76 mph gust at Pine Springs; 1 to 3 inches of snow in the northern Panhandle. [OPENED] same NWS feed
+Dec. 21: no Texas storm reports in the feed. [OPENED] same NWS feed
+Coast and San Antonio: no storm damage story on the front pages of KIII, KRIS, the Victoria Advocate, the Galveston County Daily News, The Facts or KSAT. [OPENED] https://www.kiiitv.com/ , https://www.kristv.com/ , https://www.victoriaadvocate.com/ , https://www.galvnews.com/ , https://www.thefacts.com/ , https://www.ksat.com/
+Carried over, no change: Burkburnett tornado, Dec. 5 (newest NWS Norman statement is still Update #3 of Dec. 18; it remains post-worthy and its draft is in the Dec. 14 digest, with the 13 mile path correction noted Dec. 21) [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSOUN&limit=1&fmt=text . Nacogdoches County tornado, Dec. 5 (newest NWS Shreveport statement is still the Dec. 17 Louisiana survey) [OPENED] https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=PNSSHV&limit=2&fmt=text . Dec. 13 Houston area and Trinity hail: not rechecked in detail this run; nothing about it on the Houston front pages opened today.
+Wildfire: the Texas A&M Forest Service page still reads Preparedness Level 2; no wildfire with burned structures found. [OPENED] https://tfsweb.tamu.edu/?p=8493
+
+--- END OF DIGEST ---
